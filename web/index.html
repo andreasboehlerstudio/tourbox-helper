@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TourBox Helper</title>
+  <link rel="stylesheet" href="/ui.css">
+  <script defer src="/i18n.js"></script>
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a href="#programs" class="brand" data-view="programs">
+        <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>TourBox Helper</span>
+      </a>
+      <nav class="tabs" aria-label="Ansicht" data-i18n-aria="Ansicht">
+        <button type="button" data-view="programs"><span aria-hidden="true">▤</span><strong data-i18n="Programme">Programme</strong></button>
+        <button type="button" data-view="starter"><span aria-hidden="true">⊞</span><strong data-i18n="Starter-Kit">Starter-Kit</strong></button>
+        <button type="button" data-view="sources"><span aria-hidden="true">↗</span><strong data-i18n="Quellen">Quellen</strong></button>
+      </nav>
+      <div class="app-list" id="app-list"></div>
+      <button class="settings-link" type="button" data-view="settings"><span aria-hidden="true">⚙</span><strong data-i18n="Einstellungen">Einstellungen</strong></button>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <input id="search" type="search" placeholder="Programm oder Preset suchen" aria-label="Programm oder Preset suchen"
+          data-i18n-aria="Programm oder Preset suchen" data-i18n-placeholder="Programm oder Preset suchen" autocomplete="off">
+        <button class="layout-status" id="layout-status" type="button" data-view="settings" data-i18n="Tastaturlayout wird gelesen">Tastaturlayout wird gelesen</button>
+        <button class="plain refresh" id="refresh" type="button" data-action="refresh">↻ <span data-i18n="Updates prüfen">Updates prüfen</span></button>
+        <button class="theme-switch" id="theme-switch" type="button" data-action="toggle-theme" aria-label="Darstellung wechseln">☼</button>
+      </header>
+      <main id="main" aria-live="polite">
+        <p class="initial" data-i18n="Preset-Bibliothek wird geöffnet …">Preset-Bibliothek wird geöffnet …</p>
+      </main>
+    </div>
+    <p id="toast" class="toast" role="status" hidden></p>
+    <dialog id="dialog" aria-label="Preset bearbeiten" data-i18n-aria="Preset bearbeiten"></dialog>
+  </div>
+</body>
+</html>

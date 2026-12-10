@@ -1,0 +1,194 @@
+{
+  "presetConf": {
+    "category": [
+      {
+        "name": "id821",
+        "html": "Rotating Section.html",
+        "longDesc": "NONE",
+        "items": [
+          4,
+          55
+        ],
+        "foldItems": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "fold": true
+      },
+      {
+        "name": "",
+        "html": "",
+        "longDesc": "NONE",
+        "items": [
+          47,
+          48,
+          49,
+          50,
+          172,
+          173,
+          174,
+          175,
+          187,
+          188,
+          189,
+          190,
+          202,
+          203,
+          204,
+          205
+        ],
+        "foldItems": [],
+        "fold": true
+      },
+      {
+        "name": "",
+        "shortDesc": "",
+        "items": [
+          9,
+          10
+        ],
+        "foldItems": [
+          11,
+          12,
+          13,
+          14
+        ],
+        "fold": true
+      },
+      {
+        "name": "",
+        "shortDesc": "",
+        "items": [
+          15,
+          56
+        ],
+        "foldItems": [],
+        "fold": true
+      },
+      {
+        "name": "id822",
+        "html": "Prime Four Section.html",
+        "longDesc": "NONE",
+        "items": [
+          1,
+          2,
+          51,
+          0,
+          3
+        ],
+        "foldItems": [
+          33,
+          31,
+          231,
+          24,
+          28,
+          32,
+          27,
+          30,
+          25,
+          29,
+          26
+        ],
+        "fold": true
+      },
+      {
+        "name": "id823",
+        "html": "Kit Section.html",
+        "longDesc": "NONE",
+        "items": [
+          42,
+          16,
+          17,
+          18,
+          19,
+          34,
+          35
+        ],
+        "foldItems": [
+          43,
+          44,
+          45,
+          46,
+          20,
+          21,
+          22,
+          23,
+          36,
+          37,
+          57,
+          58
+        ],
+        "fold": true
+      },
+      {
+        "name": "id3420",
+        "html": "Custom Section.html",
+        "longDesc": "NONE",
+        "items": [],
+        "foldItems": [],
+        "fold": false
+      }
+    ],
+    "ballConfigs": {}
+  },
+  "hud": {
+    "visible": false,
+    "x": 0,
+    "y": 0,
+    "monitorArea": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    },
+    "sideHideMode": 0,
+    "dockerShellSize": 259,
+    "itemFontSize": 13,
+    "itemWidth": 245,
+    "alpha": 204,
+    "toolBarAlpha": 255,
+    "coverAlpha": 51,
+    "style": 1,
+    "distractionFree": 0,
+    "items": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      42,
+      55,
+      56,
+      57,
+      58
+    ],
+    "locations": {}
+  }
+}
