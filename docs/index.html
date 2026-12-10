@@ -6,6 +6,8 @@
   <meta name="theme-color" content="#101822">
   <meta name="description" content="TourBox Helper findet Presets für deine Programme, prüft bekannte Photoshop-Kürzel und hilft beim Import in TourBox Console. Für macOS und Windows.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="TourBox Helper · Presets für deine TourBox">
   <meta property="og:description" content="Preset-Bibliothek, Import und Photoshop-Belegungsprüfung für macOS und Windows.">
   <meta property="og:url" content="https://andreasboehlerstudio.github.io/tourbox-helper/">
@@ -14,9 +16,12 @@
   <meta name="twitter:card" content="summary_large_image">
   <title>TourBox Helper · Presets für deine TourBox</title>
   <link rel="canonical" href="https://andreasboehlerstudio.github.io/tourbox-helper/">
+  <link rel="alternate" hreflang="de" href="https://andreasboehlerstudio.github.io/tourbox-helper/">
+  <link rel="alternate" hreflang="en" href="https://andreasboehlerstudio.github.io/tourbox-helper/en/">
+  <link rel="alternate" hreflang="x-default" href="https://andreasboehlerstudio.github.io/tourbox-helper/">
   <link rel="icon" href="assets/helper-mark.png" type="image/png">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="site.js"></script>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script defer src="site.js?v=2"></script>
 </head>
 <body>
   <a id="skip-to-main" class="skip" href="#inhalt">Zum Inhalt</a>
@@ -33,12 +38,14 @@
       </div>
       <div class="nav-end">
         <a id="nav-github" class="repo-link" href="https://github.com/andreasboehlerstudio/tourbox-helper">GitHub <span aria-hidden="true">↗</span></a>
+        <a id="nav-language" class="language-link" href="en/" lang="en" hreflang="en" aria-label="English" title="English">EN</a>
         <a id="nav-support" class="support-link" href="https://github.com/sponsors/andreasboehlerstudio?frequency=one-time"
           aria-label="Projekt unterstützen über GitHub Sponsors" title="Projekt unterstützen">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5 4.7 13a4.7 4.7 0 0 1 6.7-6.6l.6.7.6-.7a4.7 4.7 0 0 1 6.7 6.6Z"></path></svg>
           <span>Unterstützen</span>
         </a>
-        <button class="theme-button" type="button" aria-label="Helle Darstellung" hidden>
+        <button class="theme-button" type="button" aria-label="Helle Darstellung" title="Helle Darstellung"
+          data-light-label="Helle Darstellung" data-dark-label="Dunkle Darstellung" hidden>
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
             <g class="sun"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42M6.35 17.65l-1.42 1.42"></path></g>
             <path class="moon" d="M19.7 16.7A9 9 0 0 1 7.3 4.3 9 9 0 1 0 19.7 16.7Z"></path>
@@ -65,7 +72,7 @@
           <p class="platform-line"><span>macOS</span><span>Windows x64</span><span>v0.7.0</span></p>
         </div>
         <figure class="hero-figure">
-          <a id="hero-shot" class="hero-shot" href="assets/blender-dark.webp" data-gallery="blender">
+          <a id="hero-shot" class="hero-shot" href="assets/blender-dark.webp" data-gallery="Blender · Geräteansicht">
             <img class="hero-image" src="assets/blender-dark.webp" width="1800" height="1260"
               alt="TourBox Helper im Dunkelmodus. Die Geräteansicht zeigt die Belegung für Blender und die ausgewählte Funktion Verschieben." fetchpriority="high">
           </a>
@@ -112,9 +119,21 @@
         </div>
         <fieldset class="layout-options">
           <legend>Tastatur für dieses Beispiel</legend>
-          <label><input type="radio" name="layout" value="de" checked><span>QWERTZ</span></label>
-          <label><input type="radio" name="layout" value="fr"><span>AZERTY</span></label>
-          <label><input type="radio" name="layout" value="us"><span>US QWERTY</span></label>
+          <label>
+            <input type="radio" name="layout" value="de" checked data-result="Photoshop-Mausgeste"
+              data-note="Für Pinselgröße und Pinselhärte auf einer deutschen Tastatur.">
+            <span>QWERTZ</span>
+          </label>
+          <label>
+            <input type="radio" name="layout" value="fr" data-result="Photoshop-Mausgeste"
+              data-note="Die gleiche Anpassung funktioniert für erkannte englische Pinselbelegungen auf AZERTY.">
+            <span>AZERTY</span>
+          </label>
+          <label>
+            <input type="radio" name="layout" value="us" data-result="Originalkürzel"
+              data-note="Bei US QWERTY bleibt das englische Kürzelpaar wie im Originalpreset belegt.">
+            <span>US QWERTY</span>
+          </label>
         </fieldset>
         <div class="demo-comparison" aria-live="polite">
           <div>
@@ -138,7 +157,7 @@
       </div>
       <div class="screens-grid">
         <figure>
-          <a id="shot-library" class="screen-link" href="assets/library-dark.webp" data-gallery="library">
+          <a id="shot-library" class="screen-link" href="assets/library-dark.webp" data-gallery="Photoshop · Preset-Bibliothek">
             <img src="assets/library-dark.webp" width="1800" height="1260" loading="lazy"
               alt="Photoshop in der Programmliste mit offizieller Vorlage, Starter-Kit und einem Community-Preset von Jenny Li.">
             <span class="enlarge" aria-hidden="true">⤢</span>
@@ -146,7 +165,7 @@
           <figcaption><strong>Preset-Bibliothek</strong><span>Originalvorlage und Galerie-Einträge für Photoshop.</span></figcaption>
         </figure>
         <figure>
-          <a id="shot-photoshop" class="screen-link" href="assets/photoshop-light.webp" data-gallery="photoshop">
+          <a id="shot-photoshop" class="screen-link" href="assets/photoshop-light.webp" data-gallery="Photoshop · Belegungsprüfung">
             <img src="assets/photoshop-light.webp" width="1800" height="1260" loading="lazy"
               alt="Die Belegungsprüfung im Hellmodus zeigt die angepassten Funktionen für Pinselgröße und Pinselhärte im Testprofil.">
             <span class="enlarge" aria-hidden="true">⤢</span>
@@ -154,7 +173,7 @@
           <figcaption><strong>Photoshop-Prüfung</strong><span>Adobe-Standard und aktive Belegung im Testprofil.</span></figcaption>
         </figure>
         <figure>
-          <a id="shot-settings" class="screen-link" href="assets/settings-light.webp" data-gallery="settings">
+          <a id="shot-settings" class="screen-link" href="assets/settings-light.webp" data-gallery="Sprache und Darstellung">
             <img src="assets/settings-light.webp" width="1800" height="1260" loading="lazy"
               alt="Französische Einstellungen, deutsches QWERTZ-Layout, TourBox Elite und helle Darstellung.">
             <span class="enlarge" aria-hidden="true">⤢</span>
