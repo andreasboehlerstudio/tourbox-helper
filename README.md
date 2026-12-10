@@ -2,7 +2,7 @@
 
 TourBox Helper ist ein Desktop-Prototyp für Presets in TourBox Console. Er erkennt lokal installierte Programme, zeigt passende Vorlagen und hilft bei der Installation, Verknüpfung und Belegungsprüfung.
 
-[Projektseite und Screenshots](https://andreasboehlerstudio.github.io/tourbox-helper/) · [Aktuelles Paket](https://github.com/andreasboehlerstudio/tourbox-helper/releases/latest)
+[Projektseite und Screenshots](https://andreasboehlerstudio.github.io/tourbox-helper/) · [Aktuelles Paket](https://github.com/andreasboehlerstudio/tourbox-helper/releases/latest) · [Projekt unterstützen](https://github.com/sponsors/andreasboehlerstudio?frequency=one-time)
 
 ![TourBox Helper mit einer Blender-Belegung und der Geräteansicht](docs/assets/blender-dark.webp)
 
